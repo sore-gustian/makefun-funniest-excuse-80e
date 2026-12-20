@@ -1,15 +1,16 @@
-"""It Only Opens Up to Me.
+"""Gerald, 2 Leaves Down.
 
-Draft thinking: the excuse should sound almost responsible. A houseplant
-in crisis is absurd, but the loyalty is real, and "opens up" does double
-duty for a plant and a confidant, so the line lands soft and strange.
+Revision: give the plant a name and a timestamp, because specifics are
+what make an excuse sound like a report instead of a joke. Gerald, two
+leaves down at 6:12, first-person deadpan, and "opens up" still does
+double duty for a plant and a confidant in the final clause.
 """
 
 import os
 
 ENTRY = (
-    "Can't come in: my houseplant is having a depressive episode, and "
-    "I'm the only one it opens up to."
+    "Can't come in: Gerald, my houseplant, is in a depressive episode "
+    "— 2 leaves down at 6:12, and I'm the only one he opens up to."
 )
 
 
